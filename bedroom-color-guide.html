@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bedroom Color Guide</title>
+<style>
+:root{--off:#F5F0E7;--ivory:#EEE6D9;--greige:#D8CEC0;--mush:#C8B9A7;--taupe:#B9A58F;--walnut:#73543E;--mocha:#594238;--trim:#EEE9DF;--ink:#372c26;--muted:#756a62}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#f4eee6;color:var(--ink);line-height:1.5}
+.wrap{max-width:1080px;margin:auto;padding:24px}.hero{background:#fffaf4;border-radius:28px;padding:42px;box-shadow:0 16px 48px #5a46351a}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--walnut)}
+h1{font-size:clamp(38px,7vw,72px);line-height:.95;letter-spacing:-.045em;margin:10px 0 16px}.lead{color:var(--muted);max-width:760px}
+.room{margin-top:30px;background:var(--greige);height:420px;border-radius:24px;position:relative;overflow:hidden;border:1px solid #d7c9ba}
+.ceiling{position:absolute;left:0;right:0;top:0;height:95px;background:var(--off);box-shadow:inset 0 -12px 0 var(--ivory)}
+.bedwall{position:absolute;left:18%;right:18%;top:110px;bottom:45px;background:var(--mush);border:14px solid var(--ivory);box-shadow:0 0 0 7px var(--taupe)}
+.bedwall:before,.bedwall:after{content:"";position:absolute;top:-14px;bottom:-14px;width:50px;background:var(--walnut)}
+.bedwall:before{left:-78px}.bedwall:after{right:-78px}
+.light{position:absolute;inset:12px;border:2px solid #f7d9a3;box-shadow:0 0 18px #ffcd73}
+.floor{position:absolute;left:0;right:0;bottom:0;height:38px;background:#e9dfd3}
+section{margin-top:44px}.section-title{font-size:30px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fffaf4;border:1px solid #dfd4c8;border-radius:20px;padding:14px;display:grid;grid-template-columns:105px 1fr;gap:16px}
+.swatch{border-radius:14px;min-height:112px;border:1px solid #00000010}.card h3{margin:0 0 3px}.code{font:700 14px ui-monospace,SFMono-Regular,Menlo,monospace}.meta{font-size:14px;color:var(--muted);margin:5px 0}.copy{border:0;background:#eee3d7;color:var(--ink);padding:7px 10px;border-radius:999px;font-weight:700;cursor:pointer}
+.table{background:#fffaf4;border:1px solid #dfd4c8;border-radius:20px;overflow:hidden}.row{display:grid;grid-template-columns:1.25fr .9fr .75fr;padding:14px 18px;border-bottom:1px solid #e7ded4;gap:12px}.row:last-child{border:0}.dot{width:18px;height:18px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:8px;border:1px solid #0001}
+.note{margin-top:18px;background:#fff3df;border:1px solid #ead7b5;border-radius:16px;padding:14px 16px;color:#6a563f}
+.ratio{display:grid;grid-template-columns:6fr 2.5fr 1fr .5fr;border-radius:16px;overflow:hidden;height:58px;border:1px solid #d8cec3}.ratio div{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+footer{padding:40px 0;color:var(--muted);font-size:14px}
+@media(max-width:700px){.wrap{padding:14px}.hero{padding:26px}.grid{grid-template-columns:1fr}.room{height:320px}.bedwall{left:22%;right:22%;top:95px}.bedwall:before{left:-62px}.bedwall:after{right:-62px}.row{grid-template-columns:1fr}.ratio{grid-template-columns:6fr 2.5fr 1fr}.ratio div:last-child{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="kicker">Bedroom paint specification</div>
+<h1>Warm beige, off-white & walnut.</h1>
+<p class="lead">A clear palette for the roof, gypsum ceiling, side walls and gypsum bed-wall. The goal is a calm, warm bedroom that works with honey-toned wooden windows and warm lighting.</p>
+<div class="room" aria-label="Illustrated room color preview"><div class="ceiling"></div><div class="bedwall"><div class="light"></div></div><div class="floor"></div></div>
+<div class="note"><strong>Lighting:</strong> use 2700K to 3000K warm-white LED, preferably CRI 90+. Avoid 6000K cool white with these beige shades.</div>
+</header>
+
+<section>
+<h2 class="section-title">Exact digital reference colors</h2>
+<p class="sub">Tap any HEX code to copy it. Use these as target references, then confirm with a physical paint sample.</p>
+<div class="grid" id="palette"></div>
+</section>
+
+<section>
+<h2 class="section-title">Where to use each color</h2>
+<div class="table">
+<div class="row"><strong>Main ceiling / roof</strong><span><i class="dot" style="background:#F5F0E7"></i>Warm Off-White</span><code>#F5F0E7</code></div>
+<div class="row"><strong>Gypsum ceiling layers</strong><span><i class="dot" style="background:#EEE6D9"></i>Soft Ivory</span><code>#EEE6D9</code></div>
+<div class="row"><strong>Main side walls</strong><span><i class="dot" style="background:#D8CEC0"></i>Light Warm Greige</span><code>#D8CEC0</code></div>
+<div class="row"><strong>Bed-wall main panel</strong><span><i class="dot" style="background:#C8B9A7"></i>Mushroom Beige</span><code>#C8B9A7</code></div>
+<div class="row"><strong>Deeper bed-wall zone</strong><span><i class="dot" style="background:#B9A58F"></i>Taupe</span><code>#B9A58F</code></div>
+<div class="row"><strong>Vertical accents</strong><span><i class="dot" style="background:#73543E"></i>Walnut Brown</span><code>#73543E</code></div>
+<div class="row"><strong>Small dark details</strong><span><i class="dot" style="background:#594238"></i>Mocha Brown</span><code>#594238</code></div>
+<div class="row"><strong>Skirting / trim</strong><span><i class="dot" style="background:#EEE9DF"></i>Warm Ivory</span><code>#EEE9DF</code></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Color balance</h2>
+<p class="sub">Keep the room mostly light. Dark brown should act like an accent, not the main color.</p>
+<div class="ratio"><div style="background:#F5F0E7">60% Off-white</div><div style="background:#D8CEC0">25% Greige</div><div style="background:#B9A58F">10% Taupe</div><div style="background:#73543E;color:white">5%</div></div>
+</section>
+
+<section>
+<h2 class="section-title">Paint finish</h2>
+<div class="table">
+<div class="row"><strong>Ceiling</strong><span>Flat / dead matte</span><span>Low reflection</span></div>
+<div class="row"><strong>Walls</strong><span>Washable matte</span><span>Easy maintenance</span></div>
+<div class="row"><strong>Gypsum bed-wall</strong><span>Matte</span><span>Sharper shadows</span></div>
+<div class="row"><strong>Sample size</strong><span>At least 60 × 60 cm</span><span>Test in room</span></div>
+</div>
+<div class="note"><strong>For the paint shop:</strong> HEX/RGB colors are digital references, not universal paint formulas. Ask the shop for the nearest tint in the chosen brand, paint a sample, let it dry, then check it in daylight and under 3000K lighting.</div>
+</section>
+<footer>Bedroom Color & Gypsum Guide</footer>
+</div>
+<script>
+const colors=[
+["Warm Off-White","#F5F0E7","Main ceiling","RGB 245, 240, 231"],
+["Soft Ivory","#EEE6D9","Gypsum ceiling layers","RGB 238, 230, 217"],
+["Light Warm Greige","#D8CEC0","Main side walls","RGB 216, 206, 192"],
+["Mushroom Beige","#C8B9A7","Bed-wall main panel","RGB 200, 185, 167"],
+["Taupe","#B9A58F","Deeper bed-wall zone","RGB 185, 165, 143"],
+["Walnut Brown","#73543E","Accent strips","RGB 115, 84, 62"],
+["Mocha Brown","#594238","Small dark details","RGB 89, 66, 56"],
+["Warm Ivory","#EEE9DF","Skirting / trim","RGB 238, 233, 223"]
+];
+const root=document.getElementById("palette");
+colors.forEach(c=>{
+const d=document.createElement("article");d.className="card";
+d.innerHTML=`<div class="swatch" style="background:${c[1]}"></div><div><h3>${c[0]}</h3><button class="copy" data-code="${c[1]}">${c[1]}</button><p class="meta"><strong>Use:</strong> ${c[2]}</p><p class="meta">${c[3]}</p></div>`;
+root.appendChild(d);
+});
+document.addEventListener("click",e=>{if(e.target.matches(".copy")){navigator.clipboard.writeText(e.target.dataset.code);const x=e.target.textContent;e.target.textContent="Copied";setTimeout(()=>e.target.textContent=x,850)}})
+</script>
+</body></html>
